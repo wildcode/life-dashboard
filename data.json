@@ -1,9 +1,9 @@
 {
-  "status": "on_track",
+  "status": "attention_needed",
   "priorities": [
-    "Complete Q3 milestone deliverables",
-    "Address critical bug backlog",
-    "Finalize architecture design for module B"
+    "Resolve API latency bottlenecks in the authentication service",
+    "Finalize Q3 milestone scope with product stakeholders",
+    "Complete user acceptance testing for v2.1 release"
   ],
-  "last_updated": "2026-12-06 14:50 UTC"
+  "last_updated": "2026-12-07 17:37 UTC"
 }
