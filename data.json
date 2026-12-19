@@ -1,9 +1,9 @@
 {
-  "status": "on_track",
+  "status": "attention_needed",
   "priorities": [
-    "Finalize core feature deployment for Sprint 14",
-    "Address critical bugs identified in staging environment",
-    "Conduct user feedback sessions for newly released module"
+    "Resolve API latency bottlenecks in the reporting service",
+    "Finalize design sign-off for the new onboarding flow",
+    "Prepare infrastructure for upcoming load testing"
   ],
-  "last_updated": "2026-12-18 11:40 UTC"
+  "last_updated": "2026-12-19 11:07 UTC"
 }
